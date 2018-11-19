@@ -1,0 +1,1 @@
+![1. pyrähdyksen burndown](https://i.imgur.com/Fv66c2n.png)
